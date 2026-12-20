@@ -136,5 +136,6 @@ if __name__ == "__main__":
     buttons = {
         "OK": Pin(33, Pin.IN, Pin.PULL_UP)
     }
-    clockProtocol(matrix, pot, buttons, speed=100)
+    print("works")
+    # clockProtocol(matrix, pot, buttons, speed=100)
     
